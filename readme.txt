@@ -90,22 +90,6 @@ requirements.txt      → Dependencies
 README.txt            → Documentation
 
 
-INSTALLATION
-
-1. Clone repository
-
-git clone https://github.com/your-username/smart-agriculture-app.git
-cd smart-agriculture-app
-
-2. Install dependencies
-
-pip install -r requirements.txt
-
-3. Run application
-
-python -m streamlit run app.py
-
-
 DEPLOYMENT
 
 The application is deployed using Streamlit Cloud and accessible via a web browser.
